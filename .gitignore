@@ -76,3 +76,8 @@ Learning*Claude*
 *.txt 
 "??.txt" 
 manuscript.docx
+
+# Large intermediate arrays: keep out of git (new runs)
+dar_moe/*.npy
+dar_moe/*.npz
+results/raw/

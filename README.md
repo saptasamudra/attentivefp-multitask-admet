@@ -33,6 +33,12 @@ traces to a script and a result file listed below.
 - **Specialization versus gain.** Across 19 datasets, Spearman ρ between the largest descriptor η² and
   MoE gain was −0.17 (95% CI −0.57 to 0.27).
 
+## Follow-up work (in progress)
+
+`dar_moe/` holds a matched-protocol audit of sparse MoE and descriptor-anchored routing (DAR) on the 22 TDC ADMET
+datasets; its main result file is `results/dar_moe/results_full22_gcn.json`. See `dar_moe/README.md`.
+Planning notes, helper scripts and stray files from earlier work were moved to `archive/` (nothing was deleted).
+
 ## Router-collapse rule (used throughout)
 
 A router is *collapsed* on a dataset if no seed has more than two active experts (dominant expert for at
